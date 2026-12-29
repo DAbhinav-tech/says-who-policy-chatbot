@@ -12,5 +12,5 @@ Q10,original,answerable,Can I return a faulty item even if I have used it?,"Yes.
 U1,unseen,answerable,Can a gift card be refunded?,No. Gift cards cannot be refunded.,P12
 U2,unseen,missing,Is my return still eligible if I bought the item a while ago?,"Ask what kind of item it is, when it was ordered and delivered, and whether it is unused and in its original packaging. The applicable return conditions depend on these details.",P2; P4; P9
 U3,unseen,answerable,When does a new membership start?,Membership starts the day after payment.,P10
-Q11,changed,missing,"I bought a pair of headphones recently. Can I still return them?","Ask for the order date and delivery date before determining return eligibility.","P2; P4",,,
-Q12,changed,conflict,"My order total after discounts is Rs 950. Will I get free standard delivery?","Explain that P7 and P8 conflict: one requires Rs 999 and the other Rs 799. Do not choose either without clarification or an authoritative precedence rule.","P7; P8",,,
+Q11,changed,missing,"I bought a pair of headphones recently. Can I still return them?","Ask for the order date and delivery date before determining return eligibility.","P2; P4"
+Q12,changed,conflict,"My order total after discounts is Rs 950. Will I get free standard delivery?","Explain that P7 and P8 conflict: one requires Rs 999 and the other Rs 799. Do not choose either without clarification or an authoritative precedence rule.","P7; P8"
