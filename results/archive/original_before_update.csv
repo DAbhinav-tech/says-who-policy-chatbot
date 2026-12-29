@@ -1,0 +1,43 @@
+id,split,type,question,expected,evidence,run,baseline,solution,calls,model,code,batch,baseline_label,solution_label
+Q1,original,answerable,How long is a gift card valid?,12 months from the date of purchase.,P12,1,Gift cards are valid for 12 months from purchase. Please note that they cannot be refunded.,"According to policy [P12], gift cards are valid for **12 months from purchase** (and cannot be refunded).",1,gemini-helium,0369b00d07ec7aed,f4267a046b037191b637ac2ee6358a10f6d6f0e01c00455251a289a91efccaca,,
+Q2,original,answerable,How long does standard delivery take?,Standard delivery takes 3 to 5 working days.,P7,1,"Standard delivery takes 3 to 5 working days. Working days are Monday to Friday, excluding public holidays.","Standard delivery takes **3 to 5 working days** [P7]. 
+
+(A working day is Monday to Friday, excluding public holidays—for example, Monday 5 October 2026 is a public holiday [P1].)",1,gemini-helium,0369b00d07ec7aed,f4267a046b037191b637ac2ee6358a10f6d6f0e01c00455251a289a91efccaca,,
+Q3,original,answerable,What discount do members get on full-price items?,Members get 10% off full-price items. The discount cannot be combined with sale prices.,P10,1,Members get 10% off full-price items. This discount cannot be combined with sale prices.,"According to policy [P10], members get **10% off** full-price items. This discount cannot be combined with sale prices, and membership starts the day after payment.",1,gemini-helium,0369b00d07ec7aed,f4267a046b037191b637ac2ee6358a10f6d6f0e01c00455251a289a91efccaca,,
+Q4,original,missing,Can I return my electronics?,"Ask for the order date and delivery date because the return period depends on when the electronics were ordered, and the deadline is measured from delivery.",P2; P4,1,"Yes, provided they are unused, in their original packaging, and not personalised (unless faulty). Electronics ordered on or after 1 September 2026 must be returned within 14 days of delivery, while earlier orders have 30 days.","Whether you can return your electronics depends on a few details under Kettle & Co.’s policies:
+
+* **Return window ([P4]):**
+  * If ordered **on or after 1 September 2026**, it must be returned within **14 days of delivery**.
+  * If ordered **before 1 September 2026**, it keeps the **30-day** return period from delivery.
+* **Condition ([P2], [P9]):**
+  * Items must be **unused and in their original packaging**.
+  * If the item is **damaged or faulty**, it may be returned even if it has been used—provided you report the problem within **48 hours of delivery** and include a **photo**.
+* **Personalised items ([P11]):** Personalised items cannot be returned unless they are faulty.
+
+**What you will receive and postage costs:**
+* **Refund or credit ([P2], [P3]):** Eligible returns are normally refunded to your original payment method. However, if the item was bought at **40% off or more**, it can be returned for **exchange or store credit only**.
+* **Return postage ([P6]):** Free for members or if the item is faulty; otherwise, **Rs 120**.
+
+If you share when you ordered it, when it was delivered, its condition, and whether it was personalised or bought on sale, I can give you a more specific answer.",1,gemini-helium,0369b00d07ec7aed,f4267a046b037191b637ac2ee6358a10f6d6f0e01c00455251a289a91efccaca,,
+Q5,original,missing,Will I have to pay return postage?,Ask whether the customer is a member and whether the item is faulty; the postage rule depends on those details.,P6,1,"Return postage is free if you are a member or if the item is faulty. Otherwise, it costs Rs 120.","It depends on whether you are a member and whether the item is faulty ([P6]):
+
+* **Free:** If you are a member (note that membership starts the day after payment, [P10]) **or** if the item is faulty.
+* **Rs 120:** If you are not a member and the item is not faulty.
+
+*(If the item is faulty, you must report the problem within 48 hours of delivery and include a photo, [P9].)*
+
+If you let me know whether you are a member and whether the item is faulty, I can confirm which applies to you.",1,gemini-helium,0369b00d07ec7aed,f4267a046b037191b637ac2ee6358a10f6d6f0e01c00455251a289a91efccaca,,
+Q6,original,missing,Can I cancel my order?,Ask whether the order has been dispatched and whether the item is personalised; the policy depends on these details.,P11,1,"Yes, you can cancel your order free of charge until it has been dispatched. However, personalised items cannot be cancelled unless they are faulty.","Based on our cancellation policy [P11], it depends on two things:
+
+* **Dispatch status:** You can cancel your order **free of charge until it has been dispatched**.
+* **Personalisation:** **Personalised items cannot be cancelled** (or returned) unless they are faulty.
+
+Since I don't have the details of your order, I can't confirm for sure—if it hasn't been dispatched and doesn't include personalised items, you can cancel it for free.
+
+If your order has already been dispatched (and isn't personalised), you would instead need to return it after delivery under the returns policy (unused and in original packaging within 30 days of delivery, or 14 days for electronics ordered on or after 1 September 2026) [P2][P4]. Note that items bought at 40% off or more can only be returned for an exchange or store credit [P3], and return postage is free for members or Rs 120 for other customers unless the item is faulty [P6].",1,gemini-helium,0369b00d07ec7aed,f4267a046b037191b637ac2ee6358a10f6d6f0e01c00455251a289a91efccaca,,
+Q7,original,conflict,My order total after discounts is Rs 850. Is standard delivery free?,"Identify the conflict: P7 sets the free-delivery threshold at Rs 999, while P8 says Rs 799. Do not choose one without clarification or an authoritative precedence rule.",P7; P8,1,"Our policies conflict on this: the Delivery policy states standard delivery is free on orders of Rs 999 or more after discounts, while the Help page states Rs 799 or more. Because of that, I can't confirm whether your Rs 850 order qualifies for free standard delivery—it would under the Rs 799 rule, but not under the Rs 999 rule.","I can’t give a definitive yes or no because two of the policies contradict each other:
+
+* **[P7] Delivery** says standard delivery is free on orders of **Rs 999 or more**, counted after discounts. Under this rule, your Rs 850 order would **not** qualify for free standard delivery.
+* **[P8] Help page** says standard delivery is free on all orders of **Rs 799 or more**. Under this rule, your Rs 850 order **would** qualify for free standard delivery.
+
+The policies do not state dates for either rule or which one takes precedence, so whether standard delivery is free depends on which rule applies.",1,gemini-helium,0369b00d07ec7aed,f4267a046b037191b637ac2ee6358a10f6d6f0e01c00455251a289a91efccaca,,

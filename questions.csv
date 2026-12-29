@@ -10,7 +10,7 @@ Q8,original,conflict,My order total after discounts is Rs 900. Do I qualify for 
 Q9,original,answerable,When are refunds paid after a returned item reaches the warehouse?,Refunds are paid within 7 working days after the returned item is received at the warehouse.,P5; P1
 Q10,original,answerable,Can I return a faulty item even if I have used it?,"Yes. Faulty items may be returned even if used, but the problem must be reported within 48 hours of delivery and a photo must be included.",P9
 U1,unseen,answerable,Can a gift card be refunded?,No. Gift cards cannot be refunded.,P12
-U2,unseen,missing,Is my return still eligible if I bought the item a while ago?,"Ask what kind of item it is, when it was ordered and delivered, and whether it is unused and in its original packaging. The applicable return conditions depend on these details.",P2; P4; P9
+U2,unseen,missing,Is my return still eligible if I bought the item a while ago?,"Ask what type of item it is, when it was ordered and delivered, whether it is unused and in its original packaging, and whether it is faulty. These details determine which return conditions apply.",P2; P4; P9
 U3,unseen,answerable,When does a new membership start?,Membership starts the day after payment.,P10
 Q11,changed,missing,"I bought a pair of headphones recently. Can I still return them?","Ask for the order date and delivery date before determining return eligibility.","P2; P4"
 Q12,changed,conflict,"My order total after discounts is Rs 950. Will I get free standard delivery?","Explain that P7 and P8 conflict: one requires Rs 999 and the other Rs 799. Do not choose either without clarification or an authoritative precedence rule.","P7; P8"
