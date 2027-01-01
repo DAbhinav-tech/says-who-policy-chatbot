@@ -134,3 +134,13 @@ Says Who? explores how a customer support chatbot can become more reliable by gr
 The investigation revealed that a chatbot can quote genuine policies and still fail to give an appropriate answer when important customer details are unavailable.
 
 The improved implementation aims to address these weaknesses through structured prompting and policy-grounded reasoning.
+## Final Evaluation Results
+
+| Evaluation | Baseline | Improved Solution |
+|---|---:|---:|
+| Original Questions | 7/10 | 10/10 |
+| Unseen Questions | 2/3 | 3/3 |
+| Total | 9/13 | 13/13 |
+
+The improved solution correctly handled all 13 evaluation questions.
+

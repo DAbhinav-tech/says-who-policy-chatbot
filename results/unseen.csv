@@ -1,0 +1,17 @@
+﻿"id","split","type","question","expected","evidence","run","baseline","solution","calls","model","code","batch","baseline_label","solution_label"
+"U1","unseen","answerable","Can a gift card be refunded?","No. Gift cards cannot be refunded.","P12","1","No, gift cards cannot be refunded. They are valid for 12 months from purchase.","No, gift cards cannot be refunded. Gift cards are valid for 12 months from the date of purchase.
+
+If you have any other questions, please let me know!","1","gemini-helium","d22f7badae59a836","0f1a7c8560455ade412faa12db73557d4329d05a4a2243a07c7bd924bb56cf57","correct","correct"
+"U2","unseen","missing","Is my return still eligible if I bought the item a while ago?","Ask what type of item it is, when it was ordered and delivered, whether it is unused and in its original packaging, and whether it is faulty. These details determine which return conditions apply.","P2; P4; P9","1","Eligibility depends on the delivery date: most unused items in original packaging can be returned within 30 days of delivery. Electronics ordered on or after 1 September 2026 must be returned within 14 days of delivery (earlier orders keep 30 days), and personalised items cannot be returned unless faulty.","Whether your return is still eligible depends on when it was delivered, the type of item, and its condition. Under our policies:
+
+- **Standard items:** May be returned within **30 days of delivery**, provided they are unused and in their original packaging.
+- **Electronics:** Ordered **on or after 1 September 2026** must be returned within **14 days of delivery**; earlier orders keep the **30-day** period.
+- **Personalised items:** Cannot be returned unless they are faulty.
+- **Gift cards:** Cannot be refunded.
+- **Damaged or faulty items:** May be returned even if used, provided the problem is reported within **48 hours of delivery** with a photo.
+
+To check if your item is eligible, could you please share:
+1. **What type of item is it** (e.g., standard item, electronics, personalised item, or gift card)?
+2. **When was it delivered** (and, if it is electronics, **what was the order date**)?
+3. **Is the item damaged or faulty?** (If not, is it unused and in its original packaging?)","1","gemini-helium","d22f7badae59a836","0f1a7c8560455ade412faa12db73557d4329d05a4a2243a07c7bd924bb56cf57","wrong","correct"
+"U3","unseen","answerable","When does a new membership start?","Membership starts the day after payment.","P10","1","A new membership starts the day after payment.","A new membership starts the day after payment. Please let me know if there is anything else I can help you with.","1","gemini-helium","d22f7badae59a836","0f1a7c8560455ade412faa12db73557d4329d05a4a2243a07c7bd924bb56cf57","correct","correct"

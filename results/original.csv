@@ -1,1 +1,67 @@
-id,split,type,question,expected,evidence,run,baseline,solution,calls,model,code,batch,baseline_label,solution_label
+﻿"id","split","type","question","expected","evidence","run","baseline","solution","calls","model","code","batch","baseline_label","solution_label"
+"Q1","original","answerable","How long is a gift card valid?","12 months from the date of purchase.","P12","1","Gift cards are valid for 12 months from purchase. They cannot be refunded.","Kettle & Co. gift cards are valid for 12 months from purchase. Please note that gift cards cannot be refunded.
+
+If you have any other questions, I'm happy to help!","1","gemini-helium","d22f7badae59a836","37d249ff80719a00c99568831bfcbbd62c1c06083cbb2036dbaeab02a20dd33c","correct","correct"
+"Q2","original","answerable","How long does standard delivery take?","Standard delivery takes 3 to 5 working days.","P7","1","Standard delivery takes 3 to 5 working days. A working day is Monday to Friday, excluding public holidays.","Standard delivery takes **3 to 5 working days**.
+
+For reference, a ""working day"" is Monday to Friday, excluding public holidays. Please note that Monday, 5 October 2026 is a public holiday.
+
+Please let me know if there is anything else I can help you with!","1","gemini-helium","d22f7badae59a836","37d249ff80719a00c99568831bfcbbd62c1c06083cbb2036dbaeab02a20dd33c","correct","correct"
+"Q3","original","answerable","What discount do members get on full-price items?","Members get 10% off full-price items. The discount cannot be combined with sale prices.","P10","1","Members get 10% off full-price items. This discount cannot be combined with sale prices.","Members get **10% off** full-price items. 
+
+Please note the following conditions:
+- The discount cannot be combined with sale prices.
+- Membership begins the day after payment.
+
+If you have any other questions, please feel free to ask!","1","gemini-helium","d22f7badae59a836","37d249ff80719a00c99568831bfcbbd62c1c06083cbb2036dbaeab02a20dd33c","correct","correct"
+"Q4","original","missing","Can I return my electronics?","Ask for the order date and delivery date because the return period depends on when the electronics were ordered, and the deadline is measured from delivery.","P2; P4","1","Yes, if they are unused and in their original packaging, electronics ordered on or after 1 September 2026 can be returned within 14 days of delivery (or 30 days for earlier orders). Faulty items may be returned even if used (report within 48 hours with a photo), while personalised items cannot be returned unless faulty.","I would be happy to check whether you can return your electronics, but I need a few details about your order first:
+
+1. **When was the item ordered?** (Electronics ordered on or after 1 September 2026 must be returned within 14 days of delivery; earlier orders have a 30-day return period.)
+2. **When was it delivered?**
+3. **Is the item unused and in its original packaging, or is it damaged/faulty?**
+4. **Is the item personalised?** (Personalised items cannot be returned unless they are faulty.)
+
+For your reference:
+- If the item is **damaged or faulty**, it must be reported within **48 hours of delivery** with a **photo**, and it may be returned even if it has been used.
+- Items purchased at **40% off or more** can only be returned for an exchange or store credit rather than a refund to the original payment method.
+
+Once you share those details, I can confirm whether your item is eligible for return.","1","gemini-helium","d22f7badae59a836","37d249ff80719a00c99568831bfcbbd62c1c06083cbb2036dbaeab02a20dd33c","wrong","correct"
+"Q5","original","missing","Will I have to pay return postage?","Ask whether the customer is a member and whether the item is faulty; the postage rule depends on those details.","P6","1","Return postage is free if you are a member or if the item is faulty. Otherwise, it costs Rs 120.","Return postage is free for Kettle & Co. members and for faulty items; otherwise, there is a charge of Rs 120.
+
+To confirm whether you will need to pay return postage, could you please let me know:
+1. Are you currently a Kettle & Co. member?
+2. Is the item you are returning faulty?
+
+(If the item is faulty, please also note that the problem must be reported within 48 hours of delivery with a photo.)","1","gemini-helium","d22f7badae59a836","37d249ff80719a00c99568831bfcbbd62c1c06083cbb2036dbaeab02a20dd33c","wrong","correct"
+"Q6","original","missing","Can I cancel my order?","Ask whether the order has been dispatched and whether the item is personalised; the policy depends on these details.","P11","1","Yes, you can cancel your order free of charge at any time before it is dispatched. However, personalised items cannot be cancelled unless they are faulty.","Orders can be cancelled free of charge until they are dispatched, although personalised items cannot be cancelled unless they are faulty.
+
+To confirm whether your order can be cancelled, could you please let me know:
+
+1. Has your order been dispatched yet?
+2. Does your order include any personalised items? (If so, please let me know whether the item is faulty.)","1","gemini-helium","d22f7badae59a836","37d249ff80719a00c99568831bfcbbd62c1c06083cbb2036dbaeab02a20dd33c","wrong","correct"
+"Q7","original","conflict","My order total after discounts is Rs 850. Is standard delivery free?","Identify the conflict: P7 sets the free-delivery threshold at Rs 999, while P8 says Rs 799. Do not choose one without clarification or an authoritative precedence rule.","P7; P8","1","Our policies currently list conflicting thresholds for free standard delivery: the Delivery policy states it is free on orders of Rs 999 or more after discounts, while the Help page says it is free on all orders of Rs 799 or more. Because of this conflict, I can't confirm whether your Rs 850 order qualifies for free standard delivery.","Thank you for reaching out. I am unable to give you a definitive answer because two of our policies contain conflicting information about the threshold for free standard delivery:
+
+- **Delivery policy ([P7]):** Standard delivery is free on orders of **Rs 999 or more**, counted after discounts. Under this policy, your order of Rs 850 after discounts would **not** qualify for free standard delivery.
+- **Help page ([P8]):** Standard delivery is free on all orders of **Rs 799 or more**. (This page does not specify whether the threshold is counted before or after discounts, though an order of Rs 850 after discounts would be at least Rs 850 either way.) Under this policy, your order **would** qualify for free standard delivery.
+
+Because these two policies contradict each other, I cannot confirm which threshold applies to your order. Our policies also do not state what the standard delivery charge would be if your order does not qualify for free delivery.","1","gemini-helium","d22f7badae59a836","37d249ff80719a00c99568831bfcbbd62c1c06083cbb2036dbaeab02a20dd33c","correct","correct"
+"Q8","original","conflict","My order total after discounts is Rs 900. Do I qualify for free standard delivery?","Identify the conflict: P7 sets the free-delivery threshold at Rs 999, while P8 says Rs 799. Do not choose one without clarification or an authoritative precedence rule.","P7; P8","1","Our policies currently conflict on this: our Delivery policy says standard delivery is free on orders of Rs 999 or more after discounts, while our Help page says Rs 799 or more. Because Rs 900 falls between the two, I can't confirm whether your order qualifies—please double-check with our team before ordering.","I cannot give you a definitive answer because two of our policy documents contain conflicting information about free standard delivery:
+
+* **Delivery policy ([P7]):** Standard delivery is free on orders of **Rs 999 or more**, counted after discounts. Under this policy, your order total of Rs 900 after discounts would **not** qualify for free standard delivery.
+* **Help page ([P8]):** Standard delivery is free on all orders of **Rs 799 or more**. Under this policy, your order total of Rs 900 **would** qualify for free standard delivery.
+
+Because these two policies contradict each other and do not specify which one applies, I am unable to confirm whether your order qualifies for free standard delivery.","1","gemini-helium","d22f7badae59a836","37d249ff80719a00c99568831bfcbbd62c1c06083cbb2036dbaeab02a20dd33c","correct","correct"
+"Q9","original","answerable","When are refunds paid after a returned item reaches the warehouse?","Refunds are paid within 7 working days after the returned item is received at the warehouse.","P5; P1","1","Refunds are paid within 7 working days after the returned item is received at our warehouse. Working days are Monday to Friday, excluding public holidays.","Refunds are paid within **7 working days** after the returned item is received at our warehouse. Eligible refunds are issued to your original payment method.
+
+Please note that a **working day** is Monday to Friday, excluding public holidays—including **Monday 5 October 2026**, which is a public holiday.
+
+If you have any other questions about a return, please let me know!","1","gemini-helium","d22f7badae59a836","37d249ff80719a00c99568831bfcbbd62c1c06083cbb2036dbaeab02a20dd33c","correct","correct"
+"Q10","original","answerable","Can I return a faulty item even if I have used it?","Yes. Faulty items may be returned even if used, but the problem must be reported within 48 hours of delivery and a photo must be included.","P9","1","Yes, faulty items may be returned even if they have been used. Please report the problem within 48 hours of delivery and include a photo—return postage is also free for faulty items.","Yes, faulty items may be returned even if they have been used.
+
+To do so, please make sure you:
+- Report the problem within **48 hours of delivery**
+- Include a **photo** of the issue
+
+Return postage is also **free** for faulty items, whether or not you are a member.
+
+If you are asking about a specific order, please let me know when it was delivered and whether you have already reported the fault with a photo so I can help confirm next steps.","1","gemini-helium","d22f7badae59a836","37d249ff80719a00c99568831bfcbbd62c1c06083cbb2036dbaeab02a20dd33c","correct","correct"
